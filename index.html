@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>اختبار مهارات الرياضيات الأساسية</title>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; margin: 20px; background-color: #f4f4f4; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        .question { margin-bottom: 25px; padding: 15px; border: 1px solid #eee; border-radius: 5px; }
+        .question-title { font-weight: bold; margin-bottom: 10px; color: #2980b9; }
+        .options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        .option { display: flex; align-items: center; padding: 10px; background: #f9f9f9; border: 1px solid #ddd; border-radius: 4px; cursor: pointer; }
+        .option:hover { background-color: #eef2f3; }
+        .option input { margin-left: 10px; }
+        .submit-btn { width: 100%; padding: 15px; background-color: #27ae60; color: white; border: none; border-radius: 5px; font-size: 1.2em; cursor: pointer; margin-top: 20px; transition: 0.3s; }
+        .submit-btn:hover { background-color: #2ecc71; }
+        #status { margin-top: 20px; text-align: center; font-weight: bold; padding: 15px; border-radius: 5px; display: none; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>اختبار مهارات الرياضيات الأساسية</h1>
+    <form id="quizForm">
+        
+        <div class="question">
+            [span_1](start_span)<p class="question-title">س 1: ما ناتج العملية التالية $-15 + (-8)$؟[span_1](end_span)</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="q1" value="أ" required> أ) $-23$</label>
+                <label class="option"><input type="radio" name="q1" value="ب"> ب) $7$</label>
+                <label class="option"><input type="radio" name="q1" value="ج"> ج) $-7$</label>
+                <label class="option"><input type="radio" name="q1" value="د"> د) $23$</label>
+            </div>
+        </div>
+
+        <div class="question">
+            [span_2](start_span)<p class="question-title">س 2: أوجد قيمة المقدار $12 - (-5)9$؟[span_2](end_span)</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="q2" value="أ" required> أ) $7$</label>
+                <label class="option"><input type="radio" name="q2" value="ب"> ب) $57$</label>
+                <label class="option"><input type="radio" name="q2" value="ج"> ج) $-33$</label>
+                <label class="option"><input type="radio" name="q2" value="د"> د) $33$</label>
+            </div>
+        </div>
+
+        <div class="question">
+            [span_3](start_span)<p class="question-title">س 3: ناتج ضرب الأعداد $4 \times 25 \times 7$ هو:[span_3](end_span)</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="q3" value="أ" required> أ) $700$</label>
+                <label class="option"><input type="radio" name="q3" value="ب"> ب) $600$</label>
+                <label class="option"><input type="radio" name="q3" value="ج"> ج) $1400$</label>
+                <label class="option"><input type="radio" name="q3" value="د"> د) $100$</label>
+            </div>
+        </div>
+
+        <div class="question">
+            [span_4](start_span)<p class="question-title">س 4: ناتج قسمة $-48 \div 6$ هو:[span_4](end_span)</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="q4" value="أ" required> أ) $8$</label>
+                <label class="option"><input type="radio" name="q4" value="ب"> ب) $-8$</label>
+                <label class="option"><input type="radio" name="q4" value="ج"> ج) $-7$</label>
+                <label class="option"><input type="radio" name="q4" value="د"> د) $7$</label>
+            </div>
+        </div>
+
+        <div class="question">
+            [span_5](start_span)<p class="question-title">س 5: قيمة التعبير $10 + 2 \times 5$ تساوي:[span_5](end_span)</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="q5" value="أ" required> أ) $60$</label>
+                <label class="option"><input type="radio" name="q5" value="ب"> ب) $20$</label>
+                <label class="option"><input type="radio" name="q5" value="ج"> ج) $25$</label>
+                <label class="option"><input type="radio" name="q5" value="د"> د) $100$</label>
+            </div>
+        </div>
+
+        <div class="question">
+            [span_6](start_span)<p class="question-title">س 6: باستخدام خاصية التوزيع، ناتج $3 \times (10 + 4)$ هو:[span_6](end_span)</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="q6" value="أ" required> أ) $34$</label>
+                <label class="option"><input type="radio" name="q6" value="ب"> ب) $42$</label>
+                <label class="option"><input type="radio" name="q6" value="ج"> ج) $17$</label>
+                <label class="option"><input type="radio" name="q6" value="د"> د) $30$</label>
+            </div>
+        </div>
+
+        <div class="question">
+            [span_7](start_span)<p class="question-title">س 7: أي مما يلي يمثل الخاصية التجميعية؟[span_7](end_span)</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="q7" value="أ" required> أ) $a + b = b + a$</label>
+                <label class="option"><input type="radio" name="q7" value="ب"> ب) $a(b + c) = ab + ac$</label>
+                <label class="option"><input type="radio" name="q7" value="ج"> ج) $a + (b + c) = (a + b) + c$</label>
+                <label class="option"><input type="radio" name="q7" value="د"> د) $a \times 1 = a$</label>
+            </div>
+        </div>
+
+        <div class="question">
+            [span_8](start_span)<p class="question-title">س 8: ناتج العملية $(20 \div 4) + 3^2 - 1$ هو:[span_8](end_span)</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="q8" value="أ" required> أ) $13$</label>
+                <label class="option"><input type="radio" name="q8" value="ب"> ب) $15$</label>
+                <label class="option"><input type="radio" name="q8" value="ج"> ج) $25$</label>
+                <label class="option"><input type="radio" name="q8" value="د"> د) $20$</label>
+            </div>
+        </div>
+
+        <div class="question">
+            [span_9](start_span)<p class="question-title">س 9: ناتج العملية $-6 \times (-2) \times (-3)$ هو:[span_9](end_span)</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="q9" value="أ" required> أ) $-36$</label>
+                <label class="option"><input type="radio" name="q9" value="ب"> ب) $36$</label>
+                <label class="option"><input type="radio" name="q9" value="ج"> ج) $-11$</label>
+                <label class="option"><input type="radio" name="q9" value="د"> د) $11$</label>
+            </div>
+        </div>
+
+        <div class="question">
+            [span_10](start_span)<p class="question-title">س 10: ناتج العملية $100 - 50 \div 2 + 5$ هو:[span_10](end_span)</p>
+            <div class="options">
+                <label class="option"><input type="radio" name="q10" value="أ" required> أ) $30$</label>
+                <label class="option"><input type="radio" name="q10" value="ب"> ب) $80$</label>
+                <label class="option"><input type="radio" name="q10" value="ج"> ج) $55$</label>
+                <label class="option"><input type="radio" name="q10" value="د"> د) $70$</label>
+            </div>
+        </div>
+
+        <button type="submit" class="submit-btn">إرسال الحل والنتيجة</button>
+    </form>
+    <div id="status"></div>
+</div>
+
+<script>
+    [span_11](start_span)// مفتاح الحل المستخرج من الصفحة 3[span_11](end_span)
+    const answers = { q1: "أ", q2: "أ", q3: "أ", q4: "ب", q5: "ب", q6: "ب", q7: "ج", q8: "أ", q9: "أ", q10: "ب" };
+
+    // تهيئة EmailJS
+    (function() {
+        // استبدل بـ Public Key الخاص بك من موقع emailjs.com
+        emailjs.init("YOUR_PUBLIC_KEY");
+    })();
+
+    document.getElementById('quizForm').onsubmit = function(e) {
+        e.preventDefault();
+        const formData = new FormData(this);
+        let score = 0;
+        let details = "";
+
+        [span_12](start_span)// حساب الدرجة[span_12](end_span)
+        for (let q in answers) {
+            let userAns = formData.get(q);
+            if (userAns === answers[q]) {
+                score++;
+                details += `${q}: صح (${userAns})\n`;
+            } else {
+                details += `${q}: خطأ (إجابتك: ${userAns}, الصحيحة: ${answers[q]})\n`;
+            }
+        }
+
+        const statusDiv = document.getElementById('status');
+        statusDiv.style.display = "block";
+        statusDiv.style.backgroundColor = score > 5 ? "#d4edda" : "#f8d7da";
+        statusDiv.innerHTML = `تم حساب النتيجة: ${score} من 10. جاري الإرسال للبريد...`;
+
+        // إرسال البيانات إلى البريد
+        emailjs.send("YOUR_SERVICE_ID", "YOUR_TEMPLATE_ID", {
+            to_email: "abonaif20061@gmail.com",
+            student_score: score,
+            exam_details: details
+        })
+        .then(() => {
+            statusDiv.innerHTML = `تمت العملية بنجاح! درجتك ${score}/10 وأُرسلت النتائج إلى abonaif20061@gmail.com`;
+        }, (err) => {
+            statusDiv.innerHTML = `حدث خطأ في الإرسال، تأكد من إعدادات EmailJS. درجتك الحالية: ${score}/10`;
+            console.error("EmailJS Error:", err);
+        });
+    };
+</script>
+
+</body>
+</html>
